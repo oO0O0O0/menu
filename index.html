@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>منيو المطعم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<button id="fullscreen-btn" onclick="toggleFullscreen()">
+        ▶️ ملء الشاشة / خروج
+    </button>
+
+
+ <div id="slider">
+  <div class="slide active" data-price="5,50 €">
+    <img src="images/Cheeseburger.jpg">
+    <div class="info">Cheeseburger</div>
+  </div>
+  <div class="slide" data-price="8,50 €">
+    <img src="images/Falafel_Teller_Reis.jpg">
+    <div class="info">Falafel Teller Reis</div>
+  </div>
+  <div class="slide" data-price="8,50 €">
+    <img src="images/Falafel_Teller_Pommes_frites.jpg">
+    <div class="info">Falafel Teller Pommes frites</div>
+  </div>
+  <div class="slide" data-price="7,00 €">
+    <img src="images/Doppelter_Hamburger.jpg">
+    <div class="info">Doppelter Hamburger</div>
+  </div>
+  <div class="slide" data-price="11,00 €">
+    <img src="images/Gegrillte_Hackfleischspiesse_(2_Stuck).jpg">
+    <div class="info">Gegrillte Hackfleischspieße (2 Stück)</div>
+  </div>
+  <div class="slide" data-price="8,00 €">
+    <img src="images/Falafel_Teller_Humus.jpg">
+    <div class="info">Falafel Teller Humus</div>
+  </div>
+  <div class="slide" data-price="4,50 €">
+    
+    
+    
+    <img src="images/Shawarma_Tasche.jpg">
+    <div class="info">Shawarma Tasche</div>
+  </div>
+  <div class="slide" data-price="7,00 €">
+    <img src="images/Chicken_Nuggets_(6_Stuck).jpg">
+    <div class="info">Chicken Nuggets (6 Stück)</div>
+  </div>
+  <div class="slide" data-price="10,00 €">
+    <img src="images/Arabische_Shawarmateller.jpg">
+    <div class="info">Arabische Shawarmateller</div>
+  </div>
+  <div class="slide" data-price="35,00 €">
+    <img src="images/Gemischte_Grillplatte.jpg">
+    <div class="info">Gemischte Grillplatte</div>
+  </div>
+  <div class="slide" data-price="5,50 €">
+    <img src="images/Auberginencreme.jpg">
+    <div class="info">Auberginencreme</div>
+  </div>
+  <div class="slide" data-price="5,50 €">
+    <img src="images/Humus.jpg">
+    <div class="info">Humus</div>
+  </div>
+  <div class="slide" data-price="7,50 €">
+    <img src="images/Humus_Teller.jpg">
+    <div class="info">Humus Teller</div>
+  </div>
+  <div class="slide" data-price="5,00 €">
+    <img src="images/Falafel_Tasche_Humus.jpg">
+    <div class="info">Falafel Tasche Humus</div>
+  </div>
+  <div class="slide" data-price="5,50 €">
+    <img src="images/Falafel_Tasche_(4_Falafel).jpg">
+    <div class="info">Falafel Tasche (4 Falafel)</div>
+  </div>
+  <div class="slide" data-price="6,00 €">
+    <img src="images/Falafel_Tasche_und_Humus_(4_Falafel).jpg">
+    <div class="info">Falafel Tasche und Humus (4 Falafel)</div>
+  </div>
+  <div class="slide" data-price="5,00 €">
+    <img src="images/Vegetarische_Tasche.jpg">
+    <div class="info">Vegetarische Tasche</div>
+  </div>
+  <div class="slide" data-price="4,40 €">
+    <img src="images/Shawarma_Sandwich.jpg">
+    <div class="info">Shawarma Sandwich</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Hahnchencrispy_Tasche.jpg">
+    <div class="info">Hähnchencrispy Tasche</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Hackfleischspiess.jpg">
+    <div class="info">Hackfleischspieß</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Hahnchenspiess.jpg">
+    <div class="info">Hähnchenspieß</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Putenspiess.jpg">
+    <div class="info">Putenspieß</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Kalbsspiess.jpg">
+    <div class="info">Kalbsspieß</div>
+  </div>
+  <div class="slide" data-price="7,00 €">
+    <img src="images/Lammspiess.jpg">
+    <div class="info">Lammspieß</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/Drehspiess_Durum.jpg">
+    <div class="info">Drehspieß Dürüm</div>
+  </div>
+  <div class="slide" data-price="10,00 €">
+    <img src="images/Drehspiess_Teller_Hahnchenfleisch.jpg">
+    <div class="info">Drehspieß Teller Hähnchenfleisch</div>
+  </div>
+  <div class="slide" data-price="10,00 €">
+    <img src="images/Drehspiess_Teller_Humus.jpg">
+    <div class="info">Drehspieß Teller Humus</div>
+  </div>
+  <div class="slide" data-price="10,00 €">
+    <img src="images/Drehspiess_Teller.jpg">
+    <div class="info">Drehspieß Teller</div>
+  </div>
+  <div class="slide" data-price="7,00 €">
+    <img src="images/Drehspiess_Box_Hahnchenspiess.jpg">
+    <div class="info">Drehspieß Box Hähnchenspieß</div>
+  </div>
+  <div class="slide" data-price="6,00 €">
+    <img src="images/Drehspiess_Box_Reis.jpg">
+    <div class="info">Drehspieß Box Reis</div>
+  </div>
+  <div class="slide" data-price="7,00 €">
+    <img src="images/Drehspiess_Box_Salat.jpg">
+    <div class="info">Drehspieß Box Salat</div>
+  </div>
+  <div class="slide" data-price="5,50 €">
+    <img src="images/Hamburger.jpg">
+    <div class="info">Hamburger</div>
+  </div>
+  <div class="slide" data-price="8,00 €">
+    <img src="images/Hamburger_Teller.jpg">
+    <div class="info">Hamburger Teller</div>
+  </div>
+  <div class="slide" data-price="8,50 €">
+    <img src="images/Hamburger_Teller_Kase.jpg">
+    <div class="info">Hamburger Teller Käse</div>
+  </div>
+  <div class="slide" data-price="6,50 €">
+    <img src="images/1_2_Gegrilltes_Hahnchen.jpg">
+    <div class="info">1/2 Gegrilltes Hähnchen</div>
+  </div>
+  <div class="slide" data-price="9,00 €">
+    <img src="images/1_2_Hahnchen_Teller_Humus.jpg">
+    <div class="info">1/2 Hähnchen Teller Humus</div>
+  </div>
+  <div class="slide" data-price="10,50 €">
+    <img src="images/Ganzes_Hahnchen.jpg">
+    <div class="info">Ganzes Hähnchen</div>
+  </div>
+  <div class="slide" data-price="13,50 €">
+    <img src="images/Ganzes_Hahnchen_Knoblauch.jpg">
+    <div class="info">Ganzes Hähnchen Knoblauch</div>
+  </div>
+  <div class="slide" data-price="9,00 €">
+    <img src="images/1_2_Hahnchen_Teller.jpg">
+    <div class="info">1/2 Hähnchen Teller</div>
+  </div>
+  <div class="slide" data-price="8,00 €">
+    <img src="images/1_2_Hahnchen.jpg">
+    <div class="info">1/2 Hähnchen</div>
+  </div>
+  <div class="slide" data-price="12,00 €">
+    <img src="images/Gegrillte_Hackfleischspiesse_Humus_(2_Stuck).jpg">
+    <div class="info">Gegrillte Hackfleischspieße Humus (2 Stück)</div>
+  </div>
+  <div class="slide" data-price="12,50 €">
+    <img src="images/Lammfleisch_Spiess_Teller_2_Spiessen.jpg">
+    <div class="info">Lammfleisch Spieß Teller 2 Spießen</div>
+  </div>
+  <div class="slide" data-price="14,00 €">
+    <img src="images/Lammfleisch_Spiess_Teller_Humus.jpg">
+    <div class="info">Lammfleisch Spieß Teller Humus</div>
+  </div>
+  <div class="slide" data-price="11,00 €">
+    <img src="images/Hahnchen_Spiess_Teller_2_Spiessen.jpg">
+    <div class="info">Hähnchen Spieß Teller 2 Spießen</div>
+  </div>
+  <div class="slide" data-price="11,00 €">
+    <img src="images/Hahnchencrispy_(5_Stuck).jpg">
+    <div class="info">Hähnchencrispy (5 Stück)</div>
+  </div>
+  <div class="slide" data-price="9,00 €">
+    <img src="images/Hahnchenbrust_(5_Stuck).jpg">
+    <div class="info">Hähnchenbrust (5 Stück)</div>
+  </div>
+  <div class="slide" data-price="9,00 €">
+    <img src="images/Gemischter_Spezialteller.jpg">
+    <div class="info">Gemischter Spezialteller</div>
+  </div>
+  <div class="slide" data-price="10,00 €">
+    <img src="images/Lammfleisch_Spiess_Teller_mit_1_Spiess.jpg">
+    <div class="info">Lammfleisch Spieß Teller mit 1 Spieß</div>
+  </div>
+  <div class="slide" data-price="9,00 €">
+    <img src="images/Hahnchen_Spiess_Teller.jpg">
+    <div class="info">Hähnchen Spieß Teller</div>
+  </div>
+  <div class="slide" data-price="5,00 €">
+    <img src="images/Humus_Becher.jpg">
+    <div class="info">Humus Becher</div>
+  </div>
+  <div class="slide" data-price="5,00 €">
+    <img src="images/Aubergine_Becher.jpg">
+    <div class="info">Aubergine Becher</div>
+  </div>
+  <div class="slide" data-price="4,00 €">
+    <img src="images/Knoblauch_Becher.jpg">
+    <div class="info">Knoblauch Becher</div>
+  </div>
+  <div class="slide" data-price="4,00 €">
+    <img src="images/Scharfe_Sauce.jpg">
+    <div class="info">Scharfe Sauce</div>
+  </div>
+  <div class="slide" data-price="5,00 €">
+    <img src="images/Pommes_frites.jpg">
+    <div class="info">Pommes frites</div>
+  </div>
+  <div class="slide" data-price="2,00 €">
+    <img src="images/Coca_Cola_0_33l.jpg">
+    <div class="info">Coca-Cola 0,33l</div>
+  </div>
+  <div class="slide" data-price="2,00 €">
+    <img src="images/Fanta_Orange_0_33l.jpg">
+    <div class="info">Fanta Orange 0,33l</div>
+  </div>
+  <div class="slide" data-price="2,00 €">
+    <img src="images/Mezzo_Mix_0_33l.jpg">
+    <div class="info">Mezzo Mix 0,33l</div>
+  </div>
+  <div class="slide" data-price="2,00 €">
+    <img src="images/Sprite_0_33l.jpg">
+    <div class="info">Sprite 0,33l</div>
+  </div>
+</div>
+
+
+   
+  <div class="slide" data-price="14.25 €">
+    <img src="images/meal3.jpg">
+    <div class="info">باستا بالكريمة</div>
+  </div>
+</div>
+
+
+<div id="price"></div>
+</div>
+<audio id="music" autoplay loop>
+  <source src="music/background.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
